@@ -25,6 +25,12 @@ public abstract class EquipoReparacion {
           boolean limpiezaInterna ){
        this.codigoOrden = "ORD-"+contadorOrdenes++;
        this.estado = EstadoOrden.RECIBIDO;
+    setNombreCliente(nombreCliente);
+    setFallaReportada(fallaReportada);
+    setUrgencia(urgencia);
+    setHorasManoObra(horasManoObra);
+    setRespaldoDatos(respaldoDatos);
+    setLimpiezaInterna(limpiezaInterna);
        
    }
    //Abstractos
