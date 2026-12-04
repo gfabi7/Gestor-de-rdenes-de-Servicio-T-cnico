@@ -16,7 +16,6 @@ public class Smartphone extends EquipoReparacion {
     public Smartphone(String nombreCliente, String fallaReportada, NivelUrgencia urgencia,
                       int horasManoObra, boolean respaldoDatos, boolean limpiezaInterna,
                       String sistemaOperativo, boolean cambioPantalla) {
-        // Envía los datos generales al constructor de EquipoReparacion
         super(nombreCliente, fallaReportada, urgencia, horasManoObra, respaldoDatos, limpiezaInterna);
         setSistemaOperativo(sistemaOperativo);
         setCambioPantalla(cambioPantalla);
