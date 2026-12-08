@@ -8,12 +8,12 @@ package vista;
  *
  * @author gerso
  */
-public class UI extends javax.swing.JPanel {
+public class FrmTechRepair extends javax.swing.JPanel {
 
     /**
      * Creates new form UI
      */
-    public UI() {
+    public FrmTechRepair() {
         initComponents();
     }
 
