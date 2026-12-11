@@ -11,6 +11,13 @@ package modelo;
 public enum EstadoOrden {
     RECIBIDO,
     EN_DIAGNOSTICO,
-    LISTO_ENTREGA
-    
+    LISTO_ENTREGA;
+
+    public EstadoOrden siguiente() {
+        return switch (this) {
+            case RECIBIDO -> EN_DIAGNOSTICO;
+            case EN_DIAGNOSTICO -> LISTO_ENTREGA;
+            case LISTO_ENTREGA -> LISTO_ENTREGA;
+        };
+    }
 }

@@ -4,6 +4,9 @@
  */
 package gestor.de.ordenes.de.servicio.tecnico;
 
+import javax.swing.JFrame;
+import vista.FrmTechRepair;
+
 /**
  *
  * @author gerso
@@ -14,9 +17,15 @@ public class GestorDeOrdenesDeServicioTecnico {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
-        //solamente probando los commits
-        System.out.println("HOLA");
+       java.awt.EventQueue.invokeLater(() -> {
+            JFrame frame = new JFrame("Gestor de Órdenes de Servicio Técnico");
+            frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+            frame.setContentPane(new FrmTechRepair());
+            frame.pack();
+            frame.setLocationRelativeTo(null);
+            frame.setVisible(true);
+        });
+
     }
     
 }
